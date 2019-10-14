@@ -7,3 +7,4 @@
 - do detailu uživatelů možnost přidávat tutorům předměty, které můžou vyučovat
 - ~~ZAMYŠLENÍ při degradaci (tutor -> user) mazání vypsaných hodin daným tutorem~~
 - EMAILY!!!!!! nechodí na studenstký email
+- nastavení odesílání emailů přes databázi (SMTP)
