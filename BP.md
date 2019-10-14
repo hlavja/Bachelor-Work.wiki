@@ -1,3 +1,5 @@
+09/10/2019
+
 - ~~při editaci uživatelů se nastavuje do role automaticky ADMIN role, potřeba brát aktuální hodnotu z databáze~~
 - ~~možnost mazat uživatele DOŘEŠIT!!~~
 - texty na webu úvodní stránka, kontakt, chci pomáhat atd. předělat na html do databáze
