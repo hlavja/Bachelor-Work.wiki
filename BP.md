@@ -2,7 +2,7 @@
 
 - ~~při editaci uživatelů se nastavuje do role automaticky ADMIN role, potřeba brát aktuální hodnotu z databáze~~
 - ~~možnost mazat uživatele DOŘEŠIT!!~~
-- texty na webu úvodní stránka, kontakt, chci pomáhat atd. předělat na html do databáze
+- ~~texty na webu úvodní stránka, kontakt, chci pomáhat atd. předělat na html do databáze~~
 - ~~administrátor vypisovat lekce jakémukoliv jinému tutorovi z libovolného předmětu~~
 - ~~při vypisování lekcí aby měl tutor možnost zadat počet opakování (vždy v ten samý den za týden)~~
 - ~~při žádosti o extra lekci přidat field na poznámku~~
