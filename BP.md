@@ -10,3 +10,4 @@
 - ~~ZAMYŠLENÍ při degradaci (tutor -> user) mazání vypsaných hodin daným tutorem~~
 - EMAILY!!!!!! nechodí na studenstký email
 - nastavení odesílání emailů přes databázi (SMTP)
+- ~~HTTPS~~
