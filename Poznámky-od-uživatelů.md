@@ -8,6 +8,8 @@ S pozdravem
 XXX
 
 
+***
+
 Dobrý den,
 
 posílám připomínky k aplikaci SSC2.
