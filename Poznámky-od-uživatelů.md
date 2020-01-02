@@ -4,6 +4,7 @@ Napadlo me par napadu, co na web pridat.
 1. Každý tutor by mohl mit vlastní vizitku, kde by měl i popřípadě nějaké další infa, co může dále nabídnout. Klidně importovat vizitku s fotkou z IS/STAG, popripade nekde kolonku udelat vlastni.
 2. Dále mi napadlo udělat stránku i na coursewaru. Tam si myslím, že studenti trávi i dost času a kdyby to tam bylo zaveden jako například předmět SSC, tak by si to i mohli vyhledat a zjistit tak informace navíc.
 3. Zkusit si trochu pohrat s designem, aby nevypadal jak ZCU Template.
+
 S pozdravem
 XXX
 
